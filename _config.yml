@@ -1,0 +1,26 @@
+title: Probability and Randomized Algorithms
+description: Course page for Probability and Randomized Algorithms.
+url: https://alyssonamaral.github.io
+baseurl: /probability
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: light
+search_enabled: true
+search:
+  button: false
+heading_anchors: true
+
+# Top-right link back to the main site
+aux_links:
+  "Alysson Amaral":
+    - "https://alyssonamaral.github.io/"
+aux_links_new_tab: false
+
+footer_content: 'Last updated December 2026. This site uses <a href="https://just-the-docs.com">Just the Docs</a>, a documentation theme for Jekyll.'
+
+exclude:
+  - README.md
